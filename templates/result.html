@@ -1,0 +1,8 @@
+<!doctype html>
+<title>Download Your Photo</title>
+<h1>Your Photo is Uploaded!</h1>
+<p>Use the link or QR code to download it.</p>
+<h2>Direct Link:</h2>
+<a href="{{ presigned_url }}" target="_blank">{{ presigned_url }}</a>
+<h2>QR Code:</h2>
+<img src="{{ url_for('static', filename=qr_code_path.split('/')[-1]) }}" alt="QR Code">
